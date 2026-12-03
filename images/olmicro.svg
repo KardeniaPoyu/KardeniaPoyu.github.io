@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 144" width="240" height="144">
+  <title>Olmicro output for bin 515 when the field names swap</title>
+  <rect width="240" height="144" fill="#f3f7fd"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle" font-size="10.5" fill="#47607e">
+    <text x="81" y="25" font-weight="600">Tool output</text>
+    <text x="193" y="25" font-weight="600">Olmicro</text>
+    <g fill="#fff" stroke="#bccde5">
+      <rect x="13" y="34" width="137" height="33" rx="6"/>
+      <rect x="13" y="81" width="137" height="33" rx="6"/>
+      <rect x="174" y="34" width="38" height="33" rx="6"/>
+      <rect x="174" y="81" width="38" height="33" rx="6"/>
+    </g>
+    <path stroke="#dae3f0" d="M81 40v21m0 26v21"/>
+    <path stroke="#899fbd" stroke-width="1.3" fill="none" d="M150 50.5h23m-5-4 5 4-5 4M150 97.5h23m-5-4 5 4-5 4"/>
+    <g fill="#2a405f" font-size="10">
+      <text x="40" y="54" font-weight="600">current</text><text x="107" y="54">previous</text>
+      <text x="40" y="101">previous</text><text x="107" y="101" font-weight="600">current</text>
+    </g>
+    <g fill="#de655b"><circle cx="68" cy="50.5" r="5"/><circle cx="68" cy="97.5" r="5"/><circle cx="193" cy="50.5" r="7"/><circle cx="193" cy="97.5" r="7"/></g>
+    <g fill="#4075d2"><circle cx="136" cy="50.5" r="5"/><circle cx="136" cy="97.5" r="5"/></g>
+    <g fill="none" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m218 50 3 3 6-7" stroke="#278465"/><path d="m219 94 7 7m0-7-7 7" stroke="#c55046"/>
+    </g>
+  </g>
+</svg>

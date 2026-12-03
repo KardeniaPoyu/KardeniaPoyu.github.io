@@ -1,614 +1,126 @@
-    <!DOCTYPE html>
-    <html lang="ja">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>周 毅荣 (Yirong Zhou)</title>
-
-        <style>
-            body {
-                font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
-                line-height: 1.9;
-                color: #1a1a1a;
-                background-color: #ffffff;
-                max-width: 820px;
-                margin: 0 auto;
-                padding: 40px 24px;
-            }
-
-            header {
-                border-bottom: 1px solid #000;
-                padding-bottom: 20px;
-                margin-bottom: 40px;
-            }
-
-            h1 {
-                font-size: 24px;
-                font-weight: normal;
-                margin-bottom: 6px;
-            }
-
-            .affiliation {
-                font-size: 15px;
-                margin-top: 10px;
-            }
-
-            nav {
-                margin-bottom: 40px;
-            }
-
-            nav ul {
-                list-style: none;
-                padding: 0;
-                display: flex;
-                gap: 22px;
-                flex-wrap: wrap;
-            }
-
-            nav a {
-                color: #0000ee;
-                text-decoration: underline;
-                font-size: 14px;
-            }
-
-            h2 {
-                font-size: 18px;
-                font-weight: bold;
-                background-color: #f2f2f2;
-                padding: 6px 12px;
-                margin: 42px 0 20px 0;
-                border-left: 5px solid #333;
-            }
-
-            .profile-container {
-                display: flex;
-                gap: 40px;
-                align-items: flex-start;
-                margin-bottom: 30px;
-            }
-    /*
-            .profile-photo {
-                width: 140px;
-                height: auto;
-                border: 1px solid #666;
-                display: block;
-                background-color: #fff;
-                filter: contrast(1.05); 
-            }
-
-            移动端适配：照片居中 
-            @media (max-width: 600px) {
-                .profile-container {
-                    flex-direction: column;
-                    align-items: center;
-                    gap: 20px;
-                }
-                .profile-photo {
-                    width: 160px;
-                }
-            }
-    */
-            .profile-text p, section p {
-                text-align: justify; 
-                text-justify: inter-character;
-                word-break: break-all;
-            }
-
-            nav a:visited {
-                color: #551a8b; 
-            }
-
-            .item {
-                margin-bottom: 22px;
-                font-size: 15px;
-            }
-
-            .item-title {
-                font-weight: bold;
-            }
-
-            .item-meta {
-                font-size: 13px;
-                color: #555;
-            }
-
-
-            /* Research experience styles */
-            .research-item {
-                margin-bottom: 32px;
-                padding-bottom: 24px;
-                border-bottom: 1px dotted #ccc;
-            }
-
-            .research-item:last-child {
-                border-bottom: none;
-            }
-
-            .research-header {
-                margin-bottom: 12px;
-            }
-
-            .research-title-line {
-                display: flex;
-                justify-content: space-between;
-                align-items: baseline;
-                margin-bottom: 4px;
-                flex-wrap: wrap;
-                gap: 10px;
-            }
-
-            .research-title {
-                font-size: 16px;
-                font-weight: bold;
-            }
-
-            .research-meta {
-                font-size: 13px;
-                color: #666;
-                text-align: right;
-                white-space: nowrap;
-            }
-
-            .research-period {
-                font-size: 13px;
-                color: #666;
-                margin-bottom: 10px;
-            }
-
-            .research-desc {
-                font-size: 14px;
-                line-height: 1.8;
-                margin-bottom: 8px;
-            }
-
-            footer {
-                margin-top: 90px;
-                font-size: 12px;
-                border-top: 1px solid #eee;
-                padding-top: 12px;
-                color: #777;
-            }
-
-            .lang-nav {
-                text-align: right;
-                font-size: 12px;
-                margin-bottom: 10px;
-            }
-
-            .lang-nav a {
-                margin-left: 10px;
-                cursor: pointer;
-                color: #666;
-                text-decoration: none;
-            }
-
-            .lang-nav a.active {
-                font-weight: bold;
-                color: #000;
-                text-decoration: underline;
-            }
-
-            [data-lang] { display: none; }
-            [data-lang="ja"] { display: block; }
-        </style>
-    </head>
-
-    <body>
-
-    <div class="lang-nav">
-        <a id="btn-ja" class="active" onclick="switchLang('ja')">日本語</a>
-        <a id="btn-en" onclick="switchLang('en')">English</a>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yirong Zhou (周毅荣) · AI Agent Engineer</title>
+  <meta name="description" content="Yirong Zhou, AI agent engineer in Beijing. Research on tool use, language model evaluation and reinforcement learning, with publications, code and writing.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="assets/details-menu.js"></script>
+  <script type="module" src="assets/clipboard-copy.js"></script>
+  <script defer src="languages.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#about" data-i18n="skip">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about"><img src="assets/mark.svg" alt="" width="34" height="34">Apoyu</a>
+      <nav id="navigation">
+        <a href="#about" data-i18n="about" aria-current="location">About</a>
+        <a href="#research" data-i18n="research">Research</a>
+        <a href="#projects" data-i18n="projects">Projects</a>
+        <a href="#writing" data-i18n="writing">Writing</a>
+      </nav>
+      <div class="controls">
+        <details class="language">
+          <summary aria-label="Language / 语言 / 言語"><svg aria-hidden="true"><use href="assets/icons.svg#world"/></svg><span data-current-lang>EN</span><svg aria-hidden="true"><use href="assets/icons.svg#chevron-down"/></svg></summary>
+          <details-menu role="menu" aria-label="Language / 语言 / 言語">
+            <a role="menuitem" lang="en" href="?lang=en" data-locale="en">English</a>
+            <a role="menuitem" lang="zh" href="?lang=zh" data-locale="zh">简体中文</a>
+            <a role="menuitem" lang="ja" href="?lang=ja" data-locale="ja">日本語</a>
+          </details-menu>
+        </details>
+        <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons.svg#moon"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#sun"/></svg></button>
+        <button id="menu" aria-controls="navigation" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true"><use href="assets/icons.svg#menu-2"/></svg><svg aria-hidden="true"><use href="assets/icons.svg#x"/></svg></button>
+      </div>
     </div>
-
-    <header>
-        <h1 data-lang="ja">周 毅荣</h1>
-        <h1 data-lang="en">Yirong Zhou</h1>
-
-        <div class="affiliation" data-lang="ja">
-            中央民族大学 理学院 学部4年<br>
-            情報と計算科学専攻（2026年6月卒業予定）<br>
-            Email: yirong.zhou@muc.edu.cn
+  </header>
+  <main class="wrap">
+    <section id="about" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Yirong Zhou <span lang="zh">周毅荣</span></h1>
+        <div class="role"><strong data-i18n="role">AI Agent Engineer</strong><span><svg aria-hidden="true"><use href="assets/icons.svg#map-pin"/></svg><span data-i18n="location">Beijing, China</span></span></div>
+      </div>
+      <div class="portrait"><img src="images/image.png" alt="Yirong Zhou" width="185" height="261" fetchpriority="high"></div>
+      <div class="bio">
+        <p data-i18n="intro">I build and evaluate language model agents. I study how post-training shapes their tool use. I’m also exploring agent harnesses and open environments for reinforcement learning.</p>
+        <p><span data-i18n="bio">I graduated from Minzu University of China in 2026 with a degree in Information and Computing Science.</span> <span data-i18n="personal">Outside of work, I make games and compose music.</span></p>
+        <div class="contact">
+          <a href="mailto:kardeniapoyu@zohomail.jp"><svg aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><span data-i18n="email">Email</span></a>
+          <a href="https://github.com/KardeniaPoyu"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>GitHub</a>
+          <a href="https://x.com/KardeniaPoyu"><svg aria-hidden="true"><use href="assets/icons.svg#brand-x"/></svg>Twitter</a>
+          <a href="https://blog.apoyu.com/"><svg aria-hidden="true"><use href="assets/icons.svg#book-2"/></svg><span data-i18n="blog">Blog</span></a>
+          <a href="files/Deedy_Resume_for_Japanese_master__1_%20(5).pdf"><svg aria-hidden="true"><use href="assets/icons.svg#file-text"/></svg><span data-i18n="cv">CV</span></a>
         </div>
-
-        <div class="affiliation" data-lang="en">
-            Senior Undergraduate Student<br>
-            School of Mathematics and Information Science, Minzu University of China<br>
-            Email: yirong.zhou@muc.edu.cn
-        </div>
-    </header>
-
-    <nav>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#publications">Publications</a></li>
-            <li><a href="https://github.com/KardeniaPoyu" target="_blank">GitHub</a></li>
-            <li><a href="/files/Deedy_Resume_for_Japanese_master__1_ (5).pdf">CV (PDF)</a></li>
-        </ul>
-    </nav>
-
-    <main>
-
-    <section id="about">
-        <h2 data-lang="ja">自己紹介</h2>
-        <h2 data-lang="en">About Me</h2>
-
-        <div class="profile-container">
-            <div class="profile-text">
-                <!-- 日文 -->
-                <p data-lang="ja">
-                    中央民族大学にて情報と計算科学を専攻している学部生です。
-                    数値計算・線形代数・確率統計を中心とした数理的基礎を背景に、
-                    大規模言語モデル（LLM）および強化学習（RL）に基づく
-                    学習アルゴリズムと意思決定メカニズムに関心を持っています。
-                </p>
-
-                <p data-lang="ja">
-                    これまでの学習・研究を通じて、
-                    学習手法そのものの設計や最適化プロセスに強い関心を抱くようになり、
-                    現在は LLM の強化学習補助型微調整や方策最適化に代表される
-                    学習アルゴリズム指向の研究へと関心を広げています。
-                </p>
-
-                <p data-lang="ja">
-                    今、私は中国科学院自動化研究所にて研究助手（Research Assistant）として研究実習に参加し、
-                    DeepSeek によって提案された RPO / GRPO （Reinforcement Learning-based Preference Optimization）をはじめとする強化学習に基づく LLM 微調整手法の研究に取り組んでいます。
-                    特に、車のインタネット（Internet of Vehicles, IoV）におけるネットワークレベルの移動性予測問題を対象とし、
-                    通信資源管理やネットワーク意思決定を支援するための
-                    学習手法の適用および改良を行っています。
-                </p>
-
-                <!-- 英文 -->
-                <p data-lang="en">
-                    I am an undergraduate student majoring in Information and Computing Science at Minzu University of China.
-                    With a solid mathematical background in numerical analysis, linear algebra, and probability,
-                    my interests lie in learning algorithms and decision-making mechanisms based on
-                    large language models (LLMs) and reinforcement learning (RL).
-                </p>
-
-                <p data-lang="en">
-                    Through my academic training and research experience,
-                    I have gradually shifted my focus toward algorithm-oriented research,
-                    particularly reinforcement learning–assisted fine-tuning and policy optimization for LLMs,
-                    rather than application-specific modeling alone.
-                </p>
-
-                <p data-lang="en">
-                    Currently, I am working as a Research Assistant at the Institute of Automation,
-                    Chinese Academy of Sciences (CASIA),
-                    where I study reinforcement learning–based fine-tuning methods such as RPO and GRPO (Reinforcement Learning-based Preference Optimization).
-                    My research focuses on applying and extending these methods to
-                    network-level mobility prediction problems in the Internet of Vehicles (IoV),
-                    aiming to support communication resource management and adaptive network decision-making.
-                </p>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <section id="experience">
-        <h2 data-lang="ja">研究経歴</h2>
-        <h2 data-lang="en">Research Experience</h2>
-
-    <div class="research-item">
-        <div class="research-header">
-            <div class="research-title-line">
-                <div class="research-title" data-lang="ja">
-                    LLMとRLを用いたIoVにおけるネットワーク指向型移動性予測手法の研究
-                </div>
-                <div class="research-meta" data-lang="ja">
-                    研究助手 / 中国科学院自動化研究所
-                </div>
-
-            <div class="research-title-line">
-                <div class="research-title" data-lang="en">
-                    LLM and Reinforcement Learning based Mobility Prediction for the Internet of Vehicles
-                </div>
-                <div class="research-meta" data-lang="en">
-                    Research Assistant / Institute of Automation, Chinese Academy of Sciences
-                </div>
-            </div>
-
-            <div class="research-period">
-                2026年1月 – 現在 / Jan 2026 – Present
-            </div>
+    <section id="research" aria-labelledby="selected">
+      <div class="heading"><h2 id="selected" data-i18n="selected">Selected research</h2></div>
+      <article class="study">
+        <div class="figure"><img src="images/olmicro.svg" width="240" height="144" alt="Olmicro answers red even after the current value changes to blue."></div>
+        <div>
+          <div class="meta"><span data-i18n="experiment">Independent experiment</span><time datetime="2026-12-03">2026</time></div>
+          <h3><a href="https://blog.apoyu.com/posts/0086/" data-i18n="olmTitle">Does Olmicro read tool outputs or copy by position?</a></h3>
+          <p data-i18n="olmDesc">When I swapped the field names in a tool response, an early Olmicro checkpoint still chose the first color.</p>
+          <div class="links">
+            <a href="https://blog.apoyu.com/posts/0086/"><svg aria-hidden="true"><use href="assets/icons.svg#file-description"/></svg><span data-i18n="article">Article</span></a>
+            <a href="https://github.com/KardeniaPoyu/olmicro-tool-learning"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg><span data-i18n="code">Code</span></a>
+          </div>
         </div>
-
-        <div class="research-desc" data-lang="ja">
-    大規模言語モデル（LLM）と強化学習を組み合わせた
-    モデル微調整手法（RPO / GRPO）に関する研究に従事している。
-
-    本研究は、DeepSeek により提案された
-    RPO / GRPOを基盤とし、
-    LLM対する
-    強化学習補助型微調整フレームワークを、
-    車両インターネット環境におけるネットワーク指向の移動性予測問題へ適用・拡張することを目的とする。
-
-
-    <ul style="margin-left: 20px; font-size: 14px; line-height: 1.8;">
-    <li>
-        DeepSeek-RPO / GRPO に基づく LLM 強化学習微調整フレームワークの実装・再現
-    </li>
-    <li>
-        IoVにおけるネットワーク移動性予測に関する
-        高被引用論文の調査および問題定式化の抽出
-    </li>
-    <li>
-        GRPO を用いた移動性予測モデルの構築と、
-        既存ネットワーク予測手法との比較評価
-    </li>
-    <li>
-        学習安定性・サンプル効率・汎化性能に関する実証的分析
-    </li>
-    <li>
-        問題特性に基づく GRPO の定制化改良および方法設計
-    </li>
-    </ul>
-    </div>
-
-    <div class="research-desc" data-lang="en">
-    I am currently working as a Research Assistant at the Institute of Automation,
-    Chinese Academy of Sciences (CASIA), focusing on
-    reinforcement learning–based fine-tuning mechanisms for large language models,
-    with particular emphasis on DeepSeek-style RPO and GRPO methods.
-
-    This research investigates the application and extension of GRPO
-    (Reinforcement Preference Optimization) to
-    network-oriented mobility prediction problems in the Internet of Vehicles (IoV).
-    Specifically, the target task is mobility prediction designed to support
-    network-level decision-making, such as communication resource allocation in dynamic vehicular networks.
-
-        
-    <ul style="margin-left: 20px; font-size: 14px; line-height: 1.8;">
-    <li>
-        Reproduction and implementation of DeepSeek RPO / GRPO for LLM fine-tuning
-    </li>
-    <li>
-        Systematic review of highly-cited network-level mobility prediction literature in IoV
-    </li>
-    <li>
-        Application of GRPO to mobility prediction for network decision support
-        and comparison with established baseline methods
-    </li>
-    <li>
-        Empirical analysis of training stability, efficiency, and generalization
-    </li>
-    <li>
-        Design of task-specific enhancements to GRPO based on observed limitations
-        and networking characteristics
-    </li>
-    </ul>
-    </div>
-
-
+      </article>
+      <article class="study" id="publications">
+        <div class="figure"><img loading="lazy" src="images/69a569a138222da238bb3041119c94d1.jpg" width="1440" height="1080" alt="Vehicles in a crowded parking lot"></div>
+        <div>
+          <div class="meta"><span>IEEE CVIP</span><time datetime="2025">2025</time></div>
+          <h3 lang="en">YOLOv8-MAH: A Vehicle Detection Method Based on Mosaic Augmentation, Attention Mechanism, and Heatmap-based Interpretability</h3>
+          <p class="authors"><strong>Yirong Zhou</strong>, Siyu Zhou, Yunxiao Chang</p>
+          <div class="links">
+            <a href="https://www.proceedings.com/content/083/083520webtoc.pdf#page=3"><svg aria-hidden="true"><use href="assets/icons.svg#books"/></svg><span data-i18n="proceedings">Proceedings</span></a>
+            <button id="cite" aria-expanded="false" aria-controls="citation"><svg aria-hidden="true"><use href="assets/icons.svg#quote"/></svg>BibTeX</button>
+          </div>
+          <div id="citation" hidden>
+            <pre id="bib">@inproceedings{zhou2025yolov8mah,
+  author = {Zhou, Yirong and Zhou, Siyu and Chang, Yunxiao},
+  title = {{YOLOv8-MAH}: A Vehicle Detection Method Based on Mosaic Augmentation, Attention Mechanism, and Heatmap-based Interpretability},
+  booktitle = {2025 International Conference on Computer Vision, Image Processing and Computational Photography (CVIP)},
+  year = {2025},
+  pages = {47--50},
+  publisher = {IEEE}
+}</pre>
+            <clipboard-copy for="bib" tabindex="0" role="button"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><span data-i18n="copy">Copy</span></clipboard-copy>
+            <span class="feedback" role="status"></span>
+          </div>
         </div>
-        
-    </div>
-        <div class="research-item"> 
-            <div class="research-header">
-                <div class="research-title-line">
-                    <div class="research-title" data-lang="ja">
-                        都市交通環境における車両検出の高精度化研究
-                    </div>
-                    <div class="research-meta" data-lang="ja">
-                        自主研究 / 中央民族大学
-                    </div>
-                </div>
-                <div class="research-title-line">
-                    <div class="research-title" data-lang="en">
-                        High-Precision Vehicle Detection in Urban Traffic Environments
-                    </div>
-                    <div class="research-meta" data-lang="en">
-                        Independent Research Project / Minzu University of China
-                    </div>
-                </div>
-                <div class="research-period">2024年9月 – 2025年1月 / Sep 2024 – Jan 2025</div>
-            </div>
-            <div class="research-desc" data-lang="ja">
-                YOLOv8をベースとした車両検出モデルの改良研究に従事。複雑な都市環境における検出精度向上を目的として、以下の手法を実装・評価しました。
-
-                <ul style="margin-left: 20px; font-size: 14px; line-height: 1.8;">
-                <li>注意機構（Attention Mechanism）の統合によるモデル性能向上</li>
-                <li>データ拡張手法（Mosaic Augmentation）を用いた学習データの多様性確保</li>
-                <li>ヒートマップベースの解釈性分析による検出挙動の可視化</li>
-                <li>実時間処理を考慮した計算効率と精度のトレードオフ評価</li>
-                </ul>
-
-                本研究成果は、Conference on Computer Vision and Image Processing (CVIP) 2025にて発表予定です。
-            </div>
-            <div class="research-desc" data-lang="en">
-                Conducted research on improving YOLOv8-based vehicle detection models for complex urban scenarios. Implemented and evaluated the following approaches to enhance detection accuracy:
-
-                <ul style="margin-left: 20px; font-size: 14px; line-height: 1.8;">
-                <li>Integration of attention mechanisms to improve model performance</li>
-                <li>Mosaic augmentation strategy to enhance training data diversity</li>
-                <li>Heatmap-based interpretability analysis for visualization of detection behavior</li>
-                <li>Trade-off analysis between computational efficiency and accuracy for real-time processing</li>
-                </ul>
-
-                This work will be presented at the Conference on Computer Vision and Image Processing (CVIP) 2025.
-            </div>
-        </div>
-
-    
-
-        <div class="research-item">
-        <div class="research-header">
-            <div class="research-title-line">
-                <div class="research-title" data-lang="ja">
-                    機械学習による民族村寨の生態持続性評価モデルの構築
-                </div>
-                <div class="research-meta" data-lang="ja">
-                    URTP / 中央民族大学
-                </div>
-            </div>
-            <div class="research-title-line">
-                <div class="research-title" data-lang="en">
-                    Machine Learning for Eco-Sustainability Modeling in Ethnic Villages
-                </div>
-                <div class="research-meta" data-lang="en">
-                    URTP / Minzu University of China
-                </div>
-            </div>
-            <div class="research-period">
-        2024年6月 – 2025年5月 / Jun 2024 – May 2025
-    </div>
-
-        </div>
-
-        <div class="research-desc" data-lang="ja">
-            大学研究训练计划（URTP）の一環として、広西地域の民族村寨を対象に、
-            生態系サービスと地域経済指標の関係を定量的に評価する
-            機械学習ベースの分析フレームワークを構築しました。
-
-            <ul style="margin-left: 20px; font-size: 14px; line-height: 1.8;">
-            <li>
-                InVESTモデルを用いた生態系サービス（炭素貯蔵量・水源涵養）の定量評価
-            </li>
-            <li>
-                NDVI・降水量・土壌データなどの多源リモートセンシングデータの前処理と統合
-            </li>
-            <li>
-                Random Forest および CNN-LSTM による時空間パターンのモデリング
-            </li>
-            <li>
-                カルスト地形における生態・経済結合関係の予測精度評価
-            </li>
-            </ul>
-
-            本研究を通じて、機械学習を用いた複雑システムのモデリング手法と、
-            実データに基づく評価プロセスについて実践的な経験を積みました。
-        </div>
-
-        <div class="research-desc" data-lang="en">
-            As a core member of the University Research Training Program (URTP),
-            I developed a machine learning–based framework to quantitatively evaluate
-            ecological sustainability and development patterns in ethnic villages in Guangxi, China.
-
-            <ul style="margin-left: 20px; font-size: 14px; line-height: 1.8;">
-            <li>
-                Quantification of ecosystem services (carbon storage, water yield) using InVEST models
-            </li>
-            <li>
-                Processing and integration of multi-source geospatial data (NDVI, precipitation, soil)
-            </li>
-            <li>
-                Spatiotemporal modeling using Random Forest and CNN-LSTM architectures
-            </li>
-            <li>
-                Predictive analysis of ecology–economy coupling in karst-sensitive regions
-            </li>
-            </ul>
-
-            This project strengthened my experience in machine learning–based modeling
-            of complex real-world systems and data-driven evaluation under practical constraints.
-        </div>
-    </div>
-
+      </article>
+      <div id="experience">
+        <h3 data-i18n="experience">Experience</h3>
+        <div><strong data-i18n="assistant">Research Assistant</strong>, <span data-i18n="cas">Institute of Automation, Chinese Academy of Sciences</span> <time datetime="2026">2026</time>
+        <p data-i18n="iovDesc">I studied how to fine-tune language models with GRPO to predict vehicle movement.</p></div>
+      </div>
     </section>
-
-    <section id="research">
-        <h2 data-lang="ja">研究関心</h2>
-        <h2 data-lang="en">Research Interests</h2>
-
-        <p data-lang="ja">
-            私の研究関心は、大規模言語モデル（LLM）と強化学習を基盤とした
-            マルチモーダル知能エージェントの設計と学習メカニズムにあります。
-            視覚・言語・環境状態などの異種情報を統合し、
-            推論・意思決定・行動生成を一貫して行うエージェントシステムに強い関心を持っています。
-        </p>
-
-        <p data-lang="ja">
-            これまでのコンピュータビジョン分野での研究経験を通じて、
-            視覚情報が意思決定や行動選択にどのように寄与するかという課題意識を持つようになりました。
-            現在はこの視点を発展させ、
-            視覚入力を含むマルチモーダル情報を LLM による高次推論へ接続し、
-            強化学習によって行動方策を学習する知能エージェントの研究に取り組んでいます。
-        </p>
-
-        <p data-lang="ja">
-            特に、以下の観点から理論と実装の両面に関心を持っています。
-        </p>
-
-        <ul data-lang="ja" style="margin-left: 20px; font-size: 15px;">
-            <li>視覚・言語・状態情報を統合したマルチモーダル表現学習</li>
-            <li>LLM を用いたマルチモーダル推論および意思決定（decision reasoning）</li>
-            <li>強化学習による方策学習（policy learning）と行動最適化</li>
-            <li>ツール使用や外部モジュール連携を含むエージェント設計</li>
-            <li>知覚・推論・行動を統合したエンドツーエンドな知能システム</li>
-        </ul>
-
-        <p data-lang="en">
-            My research interests focus on multimodal intelligent agents based on
-            large language models (LLMs) and reinforcement learning.
-            I am particularly interested in agent systems that integrate visual,
-            linguistic, and state information for reasoning, decision-making,
-            and action generation.
-        </p>
-
-        <p data-lang="en">
-            Through my previous work in computer vision, I developed a strong interest in
-            how visual perception can be connected to downstream reasoning and control.
-            Building on this foundation, I now study multimodal agents that combine
-            high-level reasoning with policy learning in complex environments.
-        </p>
-
-        <p data-lang="en">
-            My current research interests include:
-        </p>
-
-        <ul data-lang="en" style="margin-left: 20px; font-size: 15px;">
-            <li>Multimodal representation learning with vision, language, and state inputs</li>
-            <li>Multimodal decision reasoning and planning with large language models</li>
-            <li>Policy learning and adaptation via reinforcement learning</li>
-            <li>Agent architectures with tool use and external module integration</li>
-            <li>End-to-end multimodal agents integrating perception, reasoning, and action</li>
-        </ul>
+    <section id="projects" aria-labelledby="project-title">
+      <div class="heading"><h2 data-i18n="projects" id="project-title">Projects</h2><a href="https://github.com/KardeniaPoyu?tab=repositories" data-i18n="more">More on GitHub</a></div>
+      <ul class="projects">
+        <li><a href="https://github.com/KardeniaPoyu/GlobexAgent"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>GlobexAgent</a><span data-i18n="globex">Multi-agent workflows for cross-border e-commerce.</span></li>
+        <li><a href="https://github.com/KardeniaPoyu/agent-tracecheck"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>agent-tracecheck</a><span data-i18n="trace">Checks training traces for broken tool calls, retry loops and missing rewards.</span></li>
+        <li><a href="https://github.com/KardeniaPoyu/muc-thesis"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>muc-thesis</a><span data-i18n="thesis">A LaTeX thesis template for Minzu University of China.</span></li>
+      </ul>
     </section>
-
-    <section id="publications">
-        <h2 data-lang="ja">研究業績</h2>
-        <h2 data-lang="en">Publications</h2>
-
-        <div class="item">
-            <span class="item-title">
-                YOLOv8-MAH: A Vehicle Detection Method Based on Mosaic Augmentation, Attention Mechanism, and Heatmap-Based Interpretability
-            </span><br>
-            <span class="item-meta">
-                <u>Yirong Zhou</u>, Yunxiao Chang, Siyu Zhou, Conference on Computer Vision and Image Processing (CVIP), 2025.
-            </span>
-        </div>
+    <section id="writing" aria-labelledby="writing-title">
+      <div class="heading"><h2 id="writing-title" data-i18n="writing">Writing</h2><a href="https://blog.apoyu.com/archive/" data-i18n="allPosts">All posts</a></div>
+      <ul class="writing">
+        <li><time datetime="2026-12-01">Dec 1, 2026</time><a href="https://x.com/KardeniaPoyu/status/2127759357735833700" data-i18n="harness">Agent harnesses and open RL environments</a><span>X</span></li>
+        <li><time datetime="2026-11-26">Nov 26, 2026</time><a href="https://blog.apoyu.com/posts/0085/" data-i18n="graduate">My first job building AI agents</a><span>EN</span></li>
+        <li><time datetime="2026-11-14">Nov 14, 2026</time><a href="https://blog.apoyu.com/posts/0084/" data-i18n="visa">Why shopping agents picked the wrong TV</a><span>中文</span></li>
+      </ul>
     </section>
-
-    <section id="languages">
-        <h2 data-lang="ja">言語能力</h2>
-        <h2 data-lang="en">Language Skills</h2>
-
-        <p data-lang="ja" style="font-size: 15px;">
-            中国語（普通話）:ネイティブ | 日本語:流暢 (JLPT N2 163点) | 英語:流暢（TOEIC 895点、TOEFL 100点）
-        </p>
-
-        <p data-lang="en" style="font-size: 15px;">
-            Chinese (Mandarin): Native | Japanese: Fluent (JLPT N2 163/180) | English: Fluent (TOEIC 895/990, TOEFL 5.0/6.0)
-        </p>
-    </section>
-
-    </main>
-
-    <footer>
-        Last updated: Jan 28, 2026<br>
-        &copy; Yirong Zhou
-    </footer>
-
-    <script>
-    function switchLang(lang) {
-        document.querySelectorAll('[data-lang]').forEach(el => {
-            el.style.display = (el.getAttribute('data-lang') === lang) ? 'block' : 'none';
-        });
-        document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
-        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-    }
-    </script>
-
-    </body>
-    </html>
+  </main>
+  <footer class="wrap"><span>© 2026 Yirong Zhou</span><a href="mailto:yirong.zhou@muc.edu.cn">yirong.zhou@muc.edu.cn</a></footer>
+</body>
+</html>
