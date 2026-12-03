@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yirong Zhou (周毅荣) · AI Agent Engineer</title>
-  <meta name="description" content="Yirong Zhou, AI agent engineer in Beijing. Research on tool use, language model evaluation and reinforcement learning, with publications, code and writing.">
+  <title>Yirong Zhou · Apoyu</title>
+  <meta name="description" content="I’m Yirong Zhou, also known as Apoyu. I build AI agents in Beijing and study how small language models read tool results.">
   <meta name="theme-color" content="#fdfcfa">
-  <link rel="icon" href="images/apoyu.png">
+  <link rel="icon" type="image/jpeg" href="images/site-icon.jpg">
   <link rel="preload" href="assets/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -42,11 +42,14 @@
   </header>
   <main class="wrap">
     <section id="about" aria-labelledby="name">
-      <img id="avatar" src="images/apoyu.png" alt="Apoyu’s illustrated avatar" width="460" height="460" fetchpriority="high">
-      <h1 id="name">Yirong Zhou <span lang="zh">周毅荣</span></h1>
+      <div class="scenery">
+        <img id="skyline" src="images/skyline.jpg" alt="Seattle skyline and Mount Rainier at dusk" width="640" height="640" fetchpriority="high">
+        <img id="ridges" src="images/ridges.jpg" alt="Mountain ridges under a violet sky" width="640" height="640">
+      </div>
+      <h1 id="name">Yirong Zhou</h1>
       <div class="bio">
-        <p data-i18n="intro">I’m an AI agent engineer in Beijing. Lately I’ve been testing whether small language models can tell which field to read when a tool returns several values.</p>
-        <p><span data-i18n="bio">I studied Information and Computing Science at Minzu University of China and graduated in 2026.</span> <span data-i18n="personal">I also make games and write music.</span></p>
+        <p data-i18n="intro">I build AI agents in Beijing. I’m studying why small language models sometimes choose the right tool but misread its output.</p>
+        <p><span data-i18n="bio">I graduated from Minzu University of China in 2026.</span> <span data-i18n="personal">Outside work, I write music and make games. I was the lead programmer for MaskForced at Global Game Jam.</span></p>
         <div class="contact">
           <a href="mailto:kardeniapoyu@zohomail.jp" data-i18n="email">Email</a>
           <a href="files/Yirong-Zhou-CV.pdf"><span data-i18n="cv">CV</span> <small>PDF</small></a>
@@ -62,8 +65,8 @@
       <div>
         <article>
           <time datetime="2026-12">2026</time>
-          <h3><a href="https://blog.apoyu.com/posts/0086/" data-i18n="olTitle">How Olmicro reads a tool response</a></h3>
-          <p data-i18n="olDesc">I swapped the labels on two colors. An early checkpoint kept picking the first color, even when the answer had changed.</p>
+          <h3><a href="https://blog.apoyu.com/posts/0086/" data-i18n="olTitle">Does Olmicro read the field names?</a></h3>
+          <p data-i18n="olDesc">I swapped the labels “current” and “previous” but left the colors in place. The correct answer changed from red to blue. An early version of Olmicro picked red both times.</p>
           <div class="references">
             <a href="https://blog.apoyu.com/posts/0086/" data-i18n="note">Research note</a>
             <a href="https://github.com/KardeniaPoyu/olmicro-tool-learning" data-i18n="code">Code</a>
@@ -71,8 +74,8 @@
         </article>
         <article id="experience">
           <time datetime="2026">2026</time>
-          <h3 data-i18n="iovTitle">Predicting vehicle movement with language models</h3>
-          <p data-i18n="iovDesc">As a research assistant at the Institute of Automation, Chinese Academy of Sciences, I studied how to fine-tune models for this task with GRPO.</p>
+          <h3 data-i18n="iovTitle">Vehicle trajectory prediction</h3>
+          <p data-i18n="iovDesc">As a research assistant at the Institute of Automation, Chinese Academy of Sciences, I tested how well language models fine-tuned with GRPO could predict a vehicle’s path.</p>
         </article>
         <article id="publications">
           <time datetime="2025">2025</time>
@@ -103,9 +106,9 @@
       <h2 id="project-title" data-i18n="projects">Projects</h2>
       <div>
         <ul class="projects">
-          <li><a href="https://github.com/KardeniaPoyu/agent-tracecheck">Agent TraceCheck</a> <span data-i18n="trace">Checks agent training data for missing tool results, repeated calls and inconsistent rewards.</span></li>
-          <li><a href="https://github.com/KardeniaPoyu/GlobexAgent">GlobexAgent</a> <span data-i18n="globex">A shopping assistant that searches product catalogs and handles orders across borders.</span></li>
-          <li><a href="https://github.com/KardeniaPoyu/muc-thesis">muc-thesis</a> <span data-i18n="thesis">A LaTeX thesis template for Minzu University of China.</span></li>
+          <li><a href="https://github.com/KardeniaPoyu/agent-tracecheck">Agent TraceCheck</a> <span data-i18n="trace">Flags missing tool responses and examples that appear in both the training and test sets.</span></li>
+          <li><a href="https://github.com/KardeniaPoyu/GlobexAgent">GlobexAgent</a> <span data-i18n="globex">A shopping assistant with one agent for product search and another for orders.</span></li>
+          <li><a href="https://github.com/KardeniaPoyu/muc-thesis">muc-thesis</a> <span data-i18n="thesis">A LaTeX template for undergraduate theses at Minzu University of China.</span></li>
         </ul>
         <a class="archive" href="https://github.com/KardeniaPoyu?tab=repositories" data-i18n="more">All repositories</a>
       </div>
@@ -114,8 +117,8 @@
       <h2 id="writing-title" data-i18n="writing">Writing</h2>
       <div>
         <ul class="writing">
-          <li><a href="https://x.com/KardeniaPoyu/status/2127759357735833700" data-i18n="harness">A note on agent harnesses and open RL environments</a><time datetime="2026-12-01">Dec 1, 2026</time></li>
-          <li><a href="https://blog.apoyu.com/posts/0085/" data-i18n="graduate">My first job building AI agents</a><time datetime="2026-11-26">Nov 26, 2026</time></li>
+          <li><a href="https://x.com/KardeniaPoyu/status/2127759357735833700" data-i18n="harness">Agent harnesses and open RL environments</a><time datetime="2026-12-01">Dec 1, 2026</time></li>
+          <li><a href="https://blog.apoyu.com/posts/0085/" data-i18n="graduate">From making games to building AI agents</a><time datetime="2026-11-26">Nov 26, 2026</time></li>
           <li><a href="https://blog.apoyu.com/posts/0084/" data-i18n="visa">Why shopping agents picked the wrong TV</a><time datetime="2026-11-14">Nov 14, 2026</time></li>
         </ul>
         <a class="archive" href="https://blog.apoyu.com/archive/" data-i18n="allPosts">Blog archive</a>
