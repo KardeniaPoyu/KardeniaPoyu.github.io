@@ -9,7 +9,7 @@ const citation = document.querySelector('#citation');
 function setTheme(dark) {
   page.classList.toggle('dark', dark);
   theme.setAttribute('aria-pressed', dark);
-  document.querySelector('meta[name="theme-color"]').content = dark ? '#111924' : '#ffffff';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#1d1b21' : '#fdfcfa';
 }
 setTheme(localStorage.getItem('theme') === 'dark');
 theme.addEventListener('click', () => {
