@@ -11,10 +11,12 @@ function setTheme(dark) {
   theme.setAttribute('aria-pressed', dark);
   document.querySelector('meta[name="theme-color"]').content = dark ? '#1d1b21' : '#fdfcfa';
 }
-setTheme(localStorage.getItem('theme') === 'dark');
+setTheme(page.classList.contains('dark'));
 theme.addEventListener('click', () => {
   setTheme(!page.classList.contains('dark'));
-  localStorage.setItem('theme', page.classList.contains('dark') ? 'dark' : 'light');
+  try {
+    localStorage.setItem('theme', page.classList.contains('dark') ? 'dark' : 'light');
+  } catch {}
 });
 
 function showMenu(open) {

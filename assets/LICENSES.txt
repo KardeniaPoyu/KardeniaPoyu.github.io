@@ -253,3 +253,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Photographs under the Unsplash License
+https://unsplash.com/license
+
+images/skyline.jpg and images/site-icon.jpg
+Madeline Liu
+https://unsplash.com/photos/city-skyline-at-dusk-with-purple-sky-heklIsyAutk
+
+images/ridges.jpg
+Mikhail Repin
+https://unsplash.com/photos/purple-and-blue-twilight-sky-with-dark-mountain-silhouettes-qeGBhEGCGMY
