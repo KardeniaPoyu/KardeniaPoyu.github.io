@@ -9,6 +9,11 @@
   <link rel="icon" type="image/jpeg" href="images/site-icon.jpg">
   <link rel="preload" href="assets/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+    } catch {}
+  </script>
   <link rel="stylesheet" href="style.css">
   <script type="module" src="assets/details-menu.js"></script>
   <script type="module" src="assets/clipboard-copy.js"></script>
@@ -43,8 +48,8 @@
   <main class="wrap">
     <section id="about" aria-labelledby="name">
       <div class="scenery">
-        <img id="skyline" src="images/skyline.jpg" alt="Seattle skyline and Mount Rainier at dusk" width="640" height="640" fetchpriority="high">
-        <img id="ridges" src="images/ridges.jpg" alt="Mountain ridges under a violet sky" width="640" height="640">
+        <img id="skyline" src="images/skyline.jpg" alt="Seattle skyline and Mount Rainier at dusk" width="640" height="640" loading="lazy">
+        <img id="ridges" src="images/ridges.jpg" alt="Mountain ridges under a violet sky" width="640" height="640" loading="lazy">
       </div>
       <h1 id="name">Yirong Zhou</h1>
       <div class="bio">
