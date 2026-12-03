@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yirong Zhou (周毅荣) · AI Agent Engineer</title>
   <meta name="description" content="Yirong Zhou, AI agent engineer in Beijing. Research on tool use, language model evaluation and reinforcement learning, with publications, code and writing.">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="assets/mark.svg">
+  <meta name="theme-color" content="#fdfcfa">
+  <link rel="icon" href="images/apoyu.png">
   <link rel="preload" href="assets/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
@@ -19,7 +19,7 @@
   <a class="skip" href="#about" data-i18n="skip">Skip to content</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#about"><img src="assets/mark.svg" alt="" width="34" height="34">Apoyu</a>
+      <a class="handle" href="#about">Apoyu</a>
       <nav id="navigation">
         <a href="#about" data-i18n="about" aria-current="location">About</a>
         <a href="#research" data-i18n="research">Research</a>
@@ -42,47 +42,46 @@
   </header>
   <main class="wrap">
     <section id="about" aria-labelledby="name">
-      <div class="identity">
-        <h1 id="name">Yirong Zhou <span lang="zh">周毅荣</span></h1>
-        <div class="role"><strong data-i18n="role">AI Agent Engineer</strong><span><svg aria-hidden="true"><use href="assets/icons.svg#map-pin"/></svg><span data-i18n="location">Beijing, China</span></span></div>
-      </div>
-      <div class="portrait"><img src="images/image.png" alt="Yirong Zhou" width="185" height="261" fetchpriority="high"></div>
+      <img id="avatar" src="images/apoyu.png" alt="Apoyu’s illustrated avatar" width="460" height="460" fetchpriority="high">
+      <h1 id="name">Yirong Zhou <span lang="zh">周毅荣</span></h1>
       <div class="bio">
-        <p data-i18n="intro">I build and evaluate language model agents. I study how post-training shapes their tool use. I’m also exploring agent harnesses and open environments for reinforcement learning.</p>
-        <p><span data-i18n="bio">I graduated from Minzu University of China in 2026 with a degree in Information and Computing Science.</span> <span data-i18n="personal">Outside of work, I make games and compose music.</span></p>
+        <p data-i18n="intro">I’m an AI agent engineer in Beijing. Lately I’ve been testing whether small language models can tell which field to read when a tool returns several values.</p>
+        <p><span data-i18n="bio">I studied Information and Computing Science at Minzu University of China and graduated in 2026.</span> <span data-i18n="personal">I also make games and write music.</span></p>
         <div class="contact">
-          <a href="mailto:kardeniapoyu@zohomail.jp"><svg aria-hidden="true"><use href="assets/icons.svg#mail"/></svg><span data-i18n="email">Email</span></a>
-          <a href="https://github.com/KardeniaPoyu"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>GitHub</a>
-          <a href="https://x.com/KardeniaPoyu"><svg aria-hidden="true"><use href="assets/icons.svg#brand-x"/></svg>Twitter</a>
-          <a href="https://blog.apoyu.com/"><svg aria-hidden="true"><use href="assets/icons.svg#book-2"/></svg><span data-i18n="blog">Blog</span></a>
-          <a href="files/Deedy_Resume_for_Japanese_master__1_%20(5).pdf"><svg aria-hidden="true"><use href="assets/icons.svg#file-text"/></svg><span data-i18n="cv">CV</span></a>
+          <a href="mailto:kardeniapoyu@zohomail.jp" data-i18n="email">Email</a>
+          <a href="files/Yirong-Zhou-CV.pdf"><span data-i18n="cv">CV</span> <small>PDF</small></a>
+          <a href="https://github.com/KardeniaPoyu">GitHub</a>
+          <a href="https://blog.apoyu.com/" data-i18n="blog">Blog</a>
+          <a href="https://x.com/KardeniaPoyu">X</a>
         </div>
       </div>
     </section>
 
-    <section id="research" aria-labelledby="selected">
-      <div class="heading"><h2 id="selected" data-i18n="selected">Selected research</h2></div>
-      <article class="study">
-        <div class="figure"><img src="images/olmicro.svg" width="240" height="144" alt="Olmicro answers red even after the current value changes to blue."></div>
-        <div>
-          <div class="meta"><span data-i18n="experiment">Independent experiment</span><time datetime="2026-12-03">2026</time></div>
-          <h3><a href="https://blog.apoyu.com/posts/0086/" data-i18n="olmTitle">Does Olmicro read tool outputs or copy by position?</a></h3>
-          <p data-i18n="olmDesc">When I swapped the field names in a tool response, an early Olmicro checkpoint still chose the first color.</p>
-          <div class="links">
-            <a href="https://blog.apoyu.com/posts/0086/"><svg aria-hidden="true"><use href="assets/icons.svg#file-description"/></svg><span data-i18n="article">Article</span></a>
-            <a href="https://github.com/KardeniaPoyu/olmicro-tool-learning"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg><span data-i18n="code">Code</span></a>
+    <section id="research" class="chapter" aria-labelledby="research-title">
+      <h2 id="research-title" data-i18n="research">Research</h2>
+      <div>
+        <article>
+          <time datetime="2026-12">2026</time>
+          <h3><a href="https://blog.apoyu.com/posts/0086/" data-i18n="olTitle">How Olmicro reads a tool response</a></h3>
+          <p data-i18n="olDesc">I swapped the labels on two colors. An early checkpoint kept picking the first color, even when the answer had changed.</p>
+          <div class="references">
+            <a href="https://blog.apoyu.com/posts/0086/" data-i18n="note">Research note</a>
+            <a href="https://github.com/KardeniaPoyu/olmicro-tool-learning" data-i18n="code">Code</a>
           </div>
-        </div>
-      </article>
-      <article class="study" id="publications">
-        <div class="figure"><img loading="lazy" src="images/69a569a138222da238bb3041119c94d1.jpg" width="1440" height="1080" alt="Vehicles in a crowded parking lot"></div>
-        <div>
-          <div class="meta"><span>IEEE CVIP</span><time datetime="2025">2025</time></div>
+        </article>
+        <article id="experience">
+          <time datetime="2026">2026</time>
+          <h3 data-i18n="iovTitle">Predicting vehicle movement with language models</h3>
+          <p data-i18n="iovDesc">As a research assistant at the Institute of Automation, Chinese Academy of Sciences, I studied how to fine-tune models for this task with GRPO.</p>
+        </article>
+        <article id="publications">
+          <time datetime="2025">2025</time>
           <h3 lang="en">YOLOv8-MAH: A Vehicle Detection Method Based on Mosaic Augmentation, Attention Mechanism, and Heatmap-based Interpretability</h3>
-          <p class="authors"><strong>Yirong Zhou</strong>, Siyu Zhou, Yunxiao Chang</p>
-          <div class="links">
-            <a href="https://www.proceedings.com/content/083/083520webtoc.pdf#page=3"><svg aria-hidden="true"><use href="assets/icons.svg#books"/></svg><span data-i18n="proceedings">Proceedings</span></a>
-            <button id="cite" aria-expanded="false" aria-controls="citation"><svg aria-hidden="true"><use href="assets/icons.svg#quote"/></svg>BibTeX</button>
+          <p><strong>Yirong Zhou</strong>, Siyu Zhou, Yunxiao Chang</p>
+          <div class="references">
+            <em>IEEE CVIP 2025</em>
+            <a href="https://www.proceedings.com/content/083/083520webtoc.pdf#page=3" data-i18n="proceedings">Proceedings</a>
+            <button id="cite" aria-expanded="false" aria-controls="citation">BibTeX</button>
           </div>
           <div id="citation" hidden>
             <pre id="bib">@inproceedings{zhou2025yolov8mah,
@@ -96,31 +95,33 @@
             <clipboard-copy for="bib" tabindex="0" role="button"><svg aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><span data-i18n="copy">Copy</span></clipboard-copy>
             <span class="feedback" role="status"></span>
           </div>
-        </div>
-      </article>
-      <div id="experience">
-        <h3 data-i18n="experience">Experience</h3>
-        <div><strong data-i18n="assistant">Research Assistant</strong>, <span data-i18n="cas">Institute of Automation, Chinese Academy of Sciences</span> <time datetime="2026">2026</time>
-        <p data-i18n="iovDesc">I studied how to fine-tune language models with GRPO to predict vehicle movement.</p></div>
+        </article>
       </div>
     </section>
-    <section id="projects" aria-labelledby="project-title">
-      <div class="heading"><h2 data-i18n="projects" id="project-title">Projects</h2><a href="https://github.com/KardeniaPoyu?tab=repositories" data-i18n="more">More on GitHub</a></div>
-      <ul class="projects">
-        <li><a href="https://github.com/KardeniaPoyu/GlobexAgent"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>GlobexAgent</a><span data-i18n="globex">Multi-agent workflows for cross-border e-commerce.</span></li>
-        <li><a href="https://github.com/KardeniaPoyu/agent-tracecheck"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>agent-tracecheck</a><span data-i18n="trace">Checks training traces for broken tool calls, retry loops and missing rewards.</span></li>
-        <li><a href="https://github.com/KardeniaPoyu/muc-thesis"><svg aria-hidden="true"><use href="assets/icons.svg#brand-github"/></svg>muc-thesis</a><span data-i18n="thesis">A LaTeX thesis template for Minzu University of China.</span></li>
-      </ul>
+
+    <section id="projects" class="chapter" aria-labelledby="project-title">
+      <h2 id="project-title" data-i18n="projects">Projects</h2>
+      <div>
+        <ul class="projects">
+          <li><a href="https://github.com/KardeniaPoyu/agent-tracecheck">Agent TraceCheck</a> <span data-i18n="trace">Checks agent training data for missing tool results, repeated calls and inconsistent rewards.</span></li>
+          <li><a href="https://github.com/KardeniaPoyu/GlobexAgent">GlobexAgent</a> <span data-i18n="globex">A shopping assistant that searches product catalogs and handles orders across borders.</span></li>
+          <li><a href="https://github.com/KardeniaPoyu/muc-thesis">muc-thesis</a> <span data-i18n="thesis">A LaTeX thesis template for Minzu University of China.</span></li>
+        </ul>
+        <a class="archive" href="https://github.com/KardeniaPoyu?tab=repositories" data-i18n="more">All repositories</a>
+      </div>
     </section>
-    <section id="writing" aria-labelledby="writing-title">
-      <div class="heading"><h2 id="writing-title" data-i18n="writing">Writing</h2><a href="https://blog.apoyu.com/archive/" data-i18n="allPosts">All posts</a></div>
-      <ul class="writing">
-        <li><time datetime="2026-12-01">Dec 1, 2026</time><a href="https://x.com/KardeniaPoyu/status/2127759357735833700" data-i18n="harness">Agent harnesses and open RL environments</a><span>X</span></li>
-        <li><time datetime="2026-11-26">Nov 26, 2026</time><a href="https://blog.apoyu.com/posts/0085/" data-i18n="graduate">My first job building AI agents</a><span>EN</span></li>
-        <li><time datetime="2026-11-14">Nov 14, 2026</time><a href="https://blog.apoyu.com/posts/0084/" data-i18n="visa">Why shopping agents picked the wrong TV</a><span>中文</span></li>
-      </ul>
+    <section id="writing" class="chapter" aria-labelledby="writing-title">
+      <h2 id="writing-title" data-i18n="writing">Writing</h2>
+      <div>
+        <ul class="writing">
+          <li><a href="https://x.com/KardeniaPoyu/status/2127759357735833700" data-i18n="harness">A note on agent harnesses and open RL environments</a><time datetime="2026-12-01">Dec 1, 2026</time></li>
+          <li><a href="https://blog.apoyu.com/posts/0085/" data-i18n="graduate">My first job building AI agents</a><time datetime="2026-11-26">Nov 26, 2026</time></li>
+          <li><a href="https://blog.apoyu.com/posts/0084/" data-i18n="visa">Why shopping agents picked the wrong TV</a><time datetime="2026-11-14">Nov 14, 2026</time></li>
+        </ul>
+        <a class="archive" href="https://blog.apoyu.com/archive/" data-i18n="allPosts">Blog archive</a>
+      </div>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 Yirong Zhou</span><a href="mailto:yirong.zhou@muc.edu.cn">yirong.zhou@muc.edu.cn</a></footer>
+  <footer class="wrap"><span>© Yirong Zhou</span><span data-i18n="updated">Updated December 2026</span></footer>
 </body>
 </html>
