@@ -51,6 +51,8 @@ h1,h2 {font-family:var(--serif);font-weight:540;letter-spacing:-.033em}
 #about {padding:53px 0 44px;align-items:start}
 .scenery {grid-row:1 / span 2;margin-top:6px}
 .scenery img {display:block;width:100%;height:auto;border-radius:8px}
+#skyline {background:linear-gradient(#b4accd,#cba9bd 40%,#827d99 58%,#28232b 76%)}
+#ridges {background:linear-gradient(#424e83,#a690af 52%,#636193 72%,#112852 84%)}
 .dark #skyline,:root:not(.dark) #ridges {display:none}
 h1 {font-size:clamp(2.35rem,4vw,3rem);line-height:1.1}
 .bio {margin-top:15px}
