@@ -6,16 +6,40 @@ const languages = document.querySelector('.language');
 const cite = document.querySelector('#cite');
 const citation = document.querySelector('#citation');
 
+const skyline = document.querySelector('#skyline');
+const ridges = document.querySelector('#ridges');
+
+function showPhoto(dark) {
+  skyline.style.display = dark ? 'none' : 'block';
+  ridges.style.display = dark ? 'block' : 'none';
+}
+
+async function switchPhoto(dark) {
+  const next = dark ? ridges : skyline;
+  next.loading = 'eager';
+  try {
+    await next.decode();
+  } catch {
+    // Keep the current photo if the new image is unavailable.
+    return;
+  }
+  if (page.classList.contains('dark') === dark) showPhoto(dark);
+}
+
 function setTheme(dark) {
   page.classList.toggle('dark', dark);
   theme.setAttribute('aria-pressed', dark);
   document.querySelector('meta[name="theme-color"]').content = dark ? '#1d1b21' : '#fdfcfa';
 }
-setTheme(page.classList.contains('dark'));
+const initialDark = page.classList.contains('dark');
+showPhoto(initialDark);
+setTheme(initialDark);
 theme.addEventListener('click', () => {
-  setTheme(!page.classList.contains('dark'));
+  const dark = !page.classList.contains('dark');
+  setTheme(dark);
+  switchPhoto(dark);
   try {
-    localStorage.setItem('theme', page.classList.contains('dark') ? 'dark' : 'light');
+    localStorage.setItem('theme', dark ? 'dark' : 'light');
   } catch {}
 });
 
