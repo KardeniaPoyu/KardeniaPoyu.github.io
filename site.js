@@ -65,8 +65,3 @@ citation.addEventListener('clipboard-copy', () => {
   clearTimeout(clearMessage);
   clearMessage = setTimeout(() => { feedback.textContent = ''; }, 2000);
 });
-for (const date of document.querySelectorAll('.writing time')) {
-  date.textContent = new Intl.DateTimeFormat(page.lang, {
-    day:'numeric', month:'short', year:'numeric', timeZone:'UTC',
-  }).format(new Date(date.dateTime));
-}
